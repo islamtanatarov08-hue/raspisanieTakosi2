@@ -1,0 +1,102 @@
+/* Основные стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    padding: 30px;
+    color: #2c3e50;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 34px;
+    font-weight: 600;
+    color: #3a4fff;
+}
+
+/* Расписание звонков */
+.bells {
+    margin-bottom: 40px;
+}
+
+.bells h2 {
+    margin-bottom: 15px;
+    font-size: 22px;
+    border-left: 5px solid #3a4fff;
+    padding-left: 10px;
+}
+
+.bells ul {
+    list-style: none;
+}
+
+.bells li {
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+.bells li:hover {
+    padding-left: 10px;
+    color: #3a4fff;
+}
+
+hr {
+    margin: 40px 0;
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, #3a4fff, #1cc88a);
+}
+
+/* Таблица расписания */
+.schedule-table {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Segoe UI', sans-serif;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+thead {
+    background: linear-gradient(90deg, #3a4fff, #1cc88a);
+    color: white;
+    text-align: left;
+    font-weight: 600;
+}
+
+th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+tbody tr:nth-child(even) {
+    background: #f4f6fb;
+}
+
+tbody tr:hover {
+    background: #d1e3ff;
+    transition: 0.3s;
+}
+
+td {
+    color: #2c3e50;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 14px;
+    color: #777;
+}
